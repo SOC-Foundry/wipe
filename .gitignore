@@ -1,0 +1,5 @@
+# Ignore payloads and large binaries
+*.json
+*.iso
+*.tar.gz
+ventoy-*/
